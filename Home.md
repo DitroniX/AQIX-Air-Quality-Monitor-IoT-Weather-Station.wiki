@@ -1,5 +1,11 @@
 Welcome to the AQIX-Air-Quality-Monitor-IoT-Weather-Station wiki!
 
+**New version of AQIX released**
+
+![AQIX ESP32-C6](https://github.com/DitroniX/AQIX-Air-Quality-Monitor-IoT-Weather-Station/blob/main/Datasheets%20and%20Information/AQIX%20Features.png)
+
+**Original AQIX ESP32-C3**
+
 AQIX is a compact, self-contained CO2 Air Quality Sensor with the addition of a range of Barometric Weather Sensors.
 
 Based on the new Espressif ESP32C3 Mini, which has both Wi-Fi and BT, the AQIX SDK board is provided with onboard Battery Holder or External DC Input.
