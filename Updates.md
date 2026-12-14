@@ -4,11 +4,13 @@
 
 ## Latest updates
 
+- **14 December 2026 · Wiki pages reorganised.** On the Docs site, Wiki Home comes first and the other guides are listed alphabetically. Project updates now have their own page.
+
 -   26-03-08 - Preproduction boards test complete.  Production in process.
 
--   26-03-02 - Preproduction boards in test.
-
 ## Repository update history
+
+-   26-03-02 - Preproduction boards in test.
 
 -   26-02-15 - AQIX ESP32-C6 In Beta Development
 
