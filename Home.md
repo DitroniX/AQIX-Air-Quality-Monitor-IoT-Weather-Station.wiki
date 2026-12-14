@@ -1,3 +1,5 @@
+[Read the project updates](Updates).
+
 Welcome to the AQIX-Air-Quality-Monitor-IoT-Weather-Station wiki!
 
 **New version of AQIX released**
