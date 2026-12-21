@@ -36,8 +36,8 @@ The fitted components, selected jumpers, and board revision determine the availa
 
 ## Interface and component references
 
-- [AQIX ESP32‐C3 Pin Mapping](https://github.com/DitroniX/AQIX-Air-Quality-Monitor-IoT-Weather-Station/wiki/AQIX-ESP32%E2%80%90C3-Pin-Mapping)
-- [AQIX ESP32‐C6 Pin Matrix](https://github.com/DitroniX/AQIX-Air-Quality-Monitor-IoT-Weather-Station/wiki/AQIX-ESP32%E2%80%90C6-Pin-Matrix)
+- [AQIX ESP32‐C3 Pin Mapping](https://github.com/DitroniX/AQIX-Air-Quality-Monitor-IoT-Weather-Station/wiki/AQIX-ESP32-C3-Pin-Mapping)
+- [AQIX ESP32‐C6 Pin Matrix](https://github.com/DitroniX/AQIX-Air-Quality-Monitor-IoT-Weather-Station/wiki/AQIX-ESP32-C6-Pin-Matrix)
 - [AQIX Schematics](https://github.com/DitroniX/AQIX-Air-Quality-Monitor-IoT-Weather-Station/wiki/AQIX-Schematics)
 
 ## Firmware and libraries
