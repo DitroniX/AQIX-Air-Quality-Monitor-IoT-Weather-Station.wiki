@@ -1,5 +1,16 @@
 # The AQIX Schematics
 
+<!-- schematic-pdf-table:start -->
+## Schematic PDF downloads
+
+The colour PDF helps distinguish signals and connections when viewing the schematic on screen. The BK (black) PDF gives fine lines and small component labels stronger contrast, which can make them clearer on some printers, particularly in monochrome. Choose the version that reads best on your printer, and always use the drawing revision that matches your board.
+
+| Board revision | Colour PDF | BK (black) PDF |
+| --- | --- | --- |
+| ESP32C6 SDK v1.2603.102 | [Colour](https://github.com/DitroniX/AQIX-Air-Quality-Monitor-IoT-Weather-Station/blob/main/Datasheets%20and%20Information/AQIX%20ESP32C6%20SDK%20v1.2603.102%20Schematic.pdf) | [BK (black)](https://github.com/DitroniX/AQIX-Air-Quality-Monitor-IoT-Weather-Station/blob/main/Datasheets%20and%20Information/AQIX%20ESP32C6%20SDK%20v1.2603.102%20Schematic%20BLK.pdf) |
+| ESP32C3 SDK v1.2409.101P (archived) | [Colour](https://github.com/DitroniX/AQIX-Air-Quality-Monitor-IoT-Weather-Station/blob/main/Datasheets%20and%20Information/Archived%20AQIX%20C3/AQIX%20ESP32C3%20SDK%20v1.2409.101P%20Schematic.pdf) | Not Available |
+<!-- schematic-pdf-table:end -->
+
 <!-- board-diagram:start -->
 ## Graphical board overview
 
@@ -12,23 +23,6 @@
 Open a diagram in a new tab. The browser fits it to the window; click the image there to zoom to 100%. The diagram page also provides vector artwork and the device and interface overview.
 <!-- board-diagram:end -->
 
-## Latest AQIX ESP32-C6
-
-[AQIL ESP32-C6 Schematic (Colour)](https://github.com/DitroniX/AQIX-Air-Quality-Monitor-IoT-Weather-Station/blob/main/Datasheets%20and%20Information/AQIX%20ESP32C6%20SDK%20v1.2603.102%20Schematic.pdf)
-
-[AQIL ESP32-C6 Schematic (Black)](https://github.com/DitroniX/AQIX-Air-Quality-Monitor-IoT-Weather-Station/blob/main/Datasheets%20and%20Information/AQIX%20ESP32C6%20SDK%20v1.2603.102%20Schematic%20BLK.pdf)
-
-## Legacy AQIX ESP32-C3
-
-[AQIX ESP32-C3](https://github.com/DitroniX/AQIX-Air-Quality-Monitor-IoT-Weather-Station/blob/main/Datasheets%20and%20Information/Archived%20AQIX%20C3/AQIX%20ESP32C3%20SDK%20v1.2409.101P%20Schematic.pdf)
-
 ## Related board reference
 
 [Board devices and functions](https://github.com/DitroniX/AQIX-Air-Quality-Monitor-IoT-Weather-Station/wiki/Board-Devices-and-Functions) connects the devices with their purpose, interfaces, and firmware references.
-
-
-<!-- reviewed-schematic-pdfs:start -->
-## Reviewed schematic PDF downloads
-
-- [AQIX — 1.2603.102](https://github.com/DitroniX/AQIX-Air-Quality-Monitor-IoT-Weather-Station/blob/main/Datasheets%20and%20Information/AQIX%20ESP32C6%20SDK%20v1.2603.102%20Schematic.pdf)
-<!-- reviewed-schematic-pdfs:end -->
