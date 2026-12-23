@@ -1,10 +1,26 @@
-Welcome to the AQIX-Air-Quality-Monitor-IoT-Weather-Station wiki!
+# AQIX
+
+<!-- ditronix-project-overview -->
+AQIX combines CO₂, temperature, humidity, pressure and light sensing in a compact ESP32-C6 environmental-monitoring board.
+<!-- /ditronix-project-overview -->
 
 <!-- ditronix-guide-links -->
 ## Find a guide
 
 [Code docs](https://docs.ditronix.net/code/AQIX-Air-Quality-Monitor-IoT-Weather-Station/) · [FAQ](https://docs.ditronix.net/projects/aqix/FAQ) · [Board devices](https://docs.ditronix.net/projects/aqix/Board-Devices-and-Functions) · [Board updates](https://docs.ditronix.net/projects/aqix/Updates) · [Discussions](https://github.com/DitroniX/AQIX-Air-Quality-Monitor-IoT-Weather-Station/discussions)
 <!-- /ditronix-guide-links -->
+
+<!-- ditronix-project-at-a-glance -->
+## Board at a glance
+
+| What it offers | Details |
+| --- | --- |
+| Air quality | SCD40 or SCD41 CO₂ sensor variants. |
+| Weather | BME280 temperature, humidity and pressure sensor. |
+| Light | Ambient light sensor. |
+| Connectivity | ESP32-C6 wireless MCU and USB-C development interface. |
+| Expansion | OneWire, I²C display/sensor connections and a FET output. |
+<!-- /ditronix-project-at-a-glance -->
 
 **New version of AQIX released**
 
