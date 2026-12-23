@@ -2,6 +2,12 @@
 
 Welcome to the AQIX-Air-Quality-Monitor-IoT-Weather-Station wiki!
 
+<!-- ditronix-guide-links -->
+## Find a guide
+
+[Code docs](https://docs.ditronix.net/code/AQIX-Air-Quality-Monitor-IoT-Weather-Station/) · [FAQ](https://docs.ditronix.net/projects/aqix/FAQ) · [Board devices](https://docs.ditronix.net/projects/aqix/Board-Devices-and-Functions) · [Discussions](https://github.com/DitroniX/AQIX-Air-Quality-Monitor-IoT-Weather-Station/discussions)
+<!-- /ditronix-guide-links -->
+
 **New version of AQIX released**
 
 ![AQIX ESP32-C6](https://github.com/DitroniX/AQIX-Air-Quality-Monitor-IoT-Weather-Station/blob/main/Datasheets%20and%20Information/AQIX%20Features.png)
